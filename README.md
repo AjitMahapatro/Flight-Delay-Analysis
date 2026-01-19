@@ -7,6 +7,7 @@ An interactive Power BI dashboard analyzing 6.1 million flight records to identi
 # Flight Delay Analysis Dashboard
 
 ## Overview
+![Flight Delay Analysis Dashboard](Flight Delay %20Analysis.png)
 
 This repository contains a comprehensive data visualization project focused on the aviation industry. The dashboard provides a high-level overview of flight operations while allowing for granular "drill-down" analysis into specific carriers, regions, and timeframes.
 
